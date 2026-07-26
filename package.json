@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/array-index-by",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Index array values by a derived key in a Map.",
   "keywords": [
     "array",
